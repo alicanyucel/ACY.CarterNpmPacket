@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  acy.carter:
+    build:
+      context: .
+      dockerfile: ACY.Carter/Dockerfile
+    image: acy.carter:latest
+    ports:
+      - "8080:80"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development

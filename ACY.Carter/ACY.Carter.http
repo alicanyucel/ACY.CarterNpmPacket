@@ -1,0 +1,6 @@
+@ACY.Carter_HostAddress = http://localhost:5293
+
+GET {{ACY.Carter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

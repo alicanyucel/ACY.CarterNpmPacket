@@ -1,0 +1,11 @@
+bin/
+obj/
+**/.vs/
+.vscode/
+**/launchSettings.json
+*.user
+*.suo
+.nuget/
+
+# Publish output
+publish/
